@@ -1,6 +1,6 @@
 # ImCore
 
-Shared Dear ImGui UI layer for the HH-Machinery applications (MTCAD, OpenStage).
+Shared Dear ImGui UI layer for HH-Machinery applications.
 Everything that is not specific to one application lives here and is maintained once.
 
 ## Contents
@@ -23,7 +23,7 @@ Everything that is not specific to one application lives here and is maintained 
 
 ## Using it from an application
 
-ImCore is a CMake library. Add it as a submodule (`first_party/ImCore`) and give it the pieces it
+ImCore is a CMake library. Add it as a submodule, and give it the pieces it
 builds against before adding the subdirectory:
 
 ```cmake
